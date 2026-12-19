@@ -49,11 +49,6 @@
 
 <img src="assets/h-activity.svg" width="100%" alt="GitHub Activity"/>
 
-<p>
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=harshshirke66&show_icons=true&hide_rank=true&hide=prs,issues&card_width=420&line_height=33&border_radius=16&bg_color=0f1524&border_color=23395d&title_color=22d3ee&icon_color=a78bfa&text_color=cbd5e1" alt="GitHub stats"/>
-<img width="49%" src="https://streak-stats.demolab.com/?user=harshshirke66&border_radius=16&background=0f1524&border=23395d&stroke=23395d&ring=22d3ee&fire=a78bfa&currStreakLabel=22d3ee&currStreakNum=f8fafc&sideNums=f8fafc&sideLabels=cbd5e1&dates=64748b" alt="GitHub streak"/>
-</p>
-
-<img width="100%" src="https://raw.githubusercontent.com/harshshirke66/harshshirke66/output/activity-graph.svg" alt="Contribution timeline"/>
+<img width="100%" src="https://raw.githubusercontent.com/harshshirke66/harshshirke66/output/activity.svg" alt="Contributions, commits, streaks, calendar and monthly activity"/>
 
 </div>

@@ -2,12 +2,17 @@
 
 <img src="assets/hero.svg" width="100%" alt="Harsh Shirke: Full Stack Developer, React Native Developer, AI/ML Engineer"/>
 
-<br/>
+<br/><br/>
 
 <a href="https://harshshirke.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge&logo=vercel&logoColor=white" height="34" alt="Portfolio"/></a>
+&nbsp;&nbsp;
 <a href="https://linkedin.com/in/harsh-shirke-990a572b1"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" height="34" alt="LinkedIn"/></a>
+&nbsp;&nbsp;
 <a href="mailto:shirkeharsh6@gmail.com"><img src="https://img.shields.io/badge/Email-c2410c?style=for-the-badge&logo=gmail&logoColor=white" height="34" alt="Email"/></a>
+&nbsp;&nbsp;
 <a href="https://www.instagram.com/_harsh_shirke"><img src="https://img.shields.io/badge/Instagram-be185d?style=for-the-badge&logo=instagram&logoColor=white" height="34" alt="Instagram"/></a>
+
+<br/><br/>
 
 <p>B.E. in <b>Artificial Intelligence &amp; Machine Learning</b>, Universal College of Engineering, Mumbai University (2023 – 2027)</p>
 

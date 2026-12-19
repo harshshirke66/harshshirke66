@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="252" viewBox="0 0 1200 252" role="img" aria-label="React Native App Developer Intern at Sugamaya Governance LLP, JUN 2026 – OCT 2026: Built cross-platform Android and iOS apps with React Native and Expo. Integrated REST APIs and authentication, tuned performance for production, and shipped real-time features with the backend team.">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace}@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}.up{animation:up .8s ease-out both}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{50%{opacity:.35}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><radialGradient id="g"><stop stop-color="#22d3ee" stop-opacity="0.25"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient><clipPath id="c"><rect width="1200" height="252" rx="20"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="252" fill="#0f1524"/><circle cx="1150" cy="0" r="300" fill="url(#g)"/>
+<rect width="8" height="252" fill="#22d3ee"/></g>
+<g class="up"><text x="64" y="62" font-size="32" font-weight="800" fill="#f8fafc">React Native App Developer Intern</text>
+<text x="64" y="102" font-size="24" font-weight="600" fill="#22d3ee">Sugamaya Governance LLP</text>
+<rect x="894" y="34" width="262" height="40" rx="20" fill="#22d3ee" fill-opacity=".14" stroke="#22d3ee" stroke-opacity=".45"/>
+<text class="m" x="1025" y="60" text-anchor="middle" font-size="17" fill="#e2e8f0">JUN 2026 – OCT 2026</text><text x="64" y="150" font-size="23" fill="#cbd5e1">Built cross-platform Android and iOS apps with React Native and Expo.</text><text x="64" y="184" font-size="23" fill="#cbd5e1">Integrated REST APIs and authentication, tuned performance for production,</text><text x="64" y="218" font-size="23" fill="#cbd5e1">and shipped real-time features with the backend team.</text></g>
+</svg>

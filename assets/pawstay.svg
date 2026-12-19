@@ -1,11 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="310" viewBox="0 0 600 310" role="img" aria-label="PawStay: Real-time booking, chat and payments with AI-powered host recommendations.">
-<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace}@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}.up{animation:up .8s ease-out both}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<defs><radialGradient id="g"><stop stop-color="#f59e0b" stop-opacity=".35"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient>
-<clipPath id="c"><rect width="600" height="310" rx="20"/></clipPath></defs>
-<g clip-path="url(#c)"><rect width="600" height="310" fill="#0f1523"/><circle cx="560" cy="10" r="220" fill="url(#g)"/><rect width="600" height="6" fill="#f59e0b"/></g>
-<rect x=".75" y=".75" width="598.5" height="308.5" rx="19.5" fill="none" stroke="#f59e0b" stroke-opacity=".45" stroke-width="1.5"/>
-<g class="up"><text x="36" y="52" font-size="17" font-weight="700" letter-spacing="3" fill="#f59e0b">PET BOARDING</text>
-<text x="36" y="100" font-size="40" font-weight="800" fill="#f8fafc">PawStay</text><text x="36" y="148" font-size="24" fill="#cbd5e1">Real-time booking, chat and payments</text><text x="36" y="184" font-size="24" fill="#cbd5e1">with AI-powered host</text><text x="36" y="220" font-size="24" fill="#cbd5e1">recommendations.</text></g>
-<line x1="36" y1="250" x2="564" y2="250" stroke="#ffffff" stroke-opacity=".1"/>
-<text class="m" x="36" y="282" font-size="18" fill="#94a3b8">Flutter · Supabase · Gemini · Razorpay</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400" role="img" aria-label="PawStay: Real-time booking, chat and payments with AI-powered host recommendations.">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace}@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}.up{animation:up .8s ease-out both}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{50%{opacity:.35}}.s{animation:pulse 2s infinite}@keyframes float{50%{translate:-30px 25px}}.f{animation:float 9s ease-in-out -1.5s infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><radialGradient id="g"><stop stop-color="#f59e0b" stop-opacity="0.34"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><clipPath id="c"><rect width="600" height="400" rx="24"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="600" height="400" fill="#0f1524"/>
+<circle class="f" cx="540" cy="30" r="260" fill="url(#g)"/>
+<g stroke="#f59e0b" stroke-opacity=".13" fill="none"><circle cx="530" cy="70" r="70"/><circle cx="530" cy="70" r="110"/><circle cx="530" cy="70" r="150"/></g></g>
+<rect x="1" y="1" width="598" height="398" rx="23" fill="none" stroke="#f59e0b" stroke-opacity=".5" stroke-width="1.5"/>
+<g class="up"><rect x="34" y="30" width="62" height="62" rx="16" fill="#f59e0b" fill-opacity=".16" stroke="#f59e0b" stroke-opacity=".5"/>
+<g transform="translate(65,61)" fill="#f59e0b"><ellipse cy="8" rx="12" ry="10"/><circle cx="-15" cy="-5" r="5"/><circle cx="-6" cy="-13" r="5"/><circle cx="6" cy="-13" r="5"/><circle cx="15" cy="-5" r="5"/></g>
+<text x="114" y="55" font-size="15" font-weight="700" letter-spacing="3" fill="#f59e0b">PET BOARDING</text>
+<text x="113" y="89" font-size="34" font-weight="800" fill="#f8fafc">PawStay</text><text x="34" y="178" font-size="23" fill="#cbd5e1">Real-time booking, chat and payments</text><text x="34" y="212" font-size="23" fill="#cbd5e1">with AI-powered host</text><text x="34" y="246" font-size="23" fill="#cbd5e1">recommendations.</text><rect x="34" y="276" width="90" height="32" rx="16" fill="#f59e0b" fill-opacity=".12" stroke="#f59e0b" stroke-opacity=".35"/><text x="79.0" y="297" text-anchor="middle" font-size="16" fill="#e2e8f0">Flutter</text><rect x="134" y="276" width="99" height="32" rx="16" fill="#f59e0b" fill-opacity=".12" stroke="#f59e0b" stroke-opacity=".35"/><text x="183.5" y="297" text-anchor="middle" font-size="16" fill="#e2e8f0">Supabase</text><rect x="243" y="276" width="81" height="32" rx="16" fill="#f59e0b" fill-opacity=".12" stroke="#f59e0b" stroke-opacity=".35"/><text x="283.5" y="297" text-anchor="middle" font-size="16" fill="#e2e8f0">Gemini</text><rect x="334" y="276" width="99" height="32" rx="16" fill="#f59e0b" fill-opacity=".12" stroke="#f59e0b" stroke-opacity=".35"/><text x="383.5" y="297" text-anchor="middle" font-size="16" fill="#e2e8f0">Razorpay</text></g>
+<line x1="34" y1="332" x2="566" y2="332" stroke="#ffffff" stroke-opacity=".09"/>
+<circle class="s" cx="42" cy="364" r="6" fill="#4ade80"/><text x="58" y="371" font-size="19" fill="#94a3b8">Live</text>
+<text x="566" y="371" text-anchor="end" font-size="20" font-weight="700" fill="#f59e0b">View live demo  →</text>
 </svg>

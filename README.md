@@ -2,92 +2,53 @@
 
 <img src="assets/hero.svg" width="100%" alt="Harsh Shirke: Full Stack Developer, React Native Developer, AI/ML Engineer"/>
 
-<br/><br/>
+<br/>
 
-<a href="https://harshshirke.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/harsh-shirke-990a572b1"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:shirkeharsh6@gmail.com"><img src="https://img.shields.io/badge/Email-c2410c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://www.instagram.com/_harsh_shirke"><img src="https://img.shields.io/badge/Instagram-be185d?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://harshshirke.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge&logo=vercel&logoColor=white" height="34" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/harsh-shirke-990a572b1"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" height="34" alt="LinkedIn"/></a>
+<a href="mailto:shirkeharsh6@gmail.com"><img src="https://img.shields.io/badge/Email-c2410c?style=for-the-badge&logo=gmail&logoColor=white" height="34" alt="Email"/></a>
+<a href="https://www.instagram.com/_harsh_shirke"><img src="https://img.shields.io/badge/Instagram-be185d?style=for-the-badge&logo=instagram&logoColor=white" height="34" alt="Instagram"/></a>
 
-</div>
+<p>B.E. in <b>Artificial Intelligence &amp; Machine Learning</b>, Universal College of Engineering, Mumbai University (2023 – 2027)</p>
 
-## About me
+<img src="assets/h-projects.svg" width="100%" alt="Featured Projects"/>
 
-I'm a **B.E. student in Artificial Intelligence & Machine Learning** at Universal College of Engineering, Mumbai University (2023 – 2027). I build web and mobile apps with React, Next.js, Node.js and React Native, and add AI where it actually helps the user.
+<p>
+<a href="https://swasthsetuweb.vercel.app"><img src="assets/swasthsetu.svg" width="49%" alt="SwasthSetu"/></a>
+<a href="https://pawstay-three.vercel.app/"><img src="assets/pawstay.svg" width="49%" alt="PawStay"/></a>
+</p>
+<p>
+<a href="https://projectkisan.vercel.app/"><img src="assets/kisan.svg" width="49%" alt="Project Kisan"/></a>
+<a href="https://antarvani.vercel.app/"><img src="assets/antarvani.svg" width="49%" alt="AntarVani"/></a>
+</p>
+<p>
+<a href="https://querylab-ten.vercel.app/"><img src="assets/querylab.svg" width="49%" alt="QueryLab"/></a>
+<a href="https://precrastai.vercel.app/"><img src="assets/legalai.svg" width="49%" alt="Legal AI"/></a>
+</p>
 
-**Open to internships, freelance work and collaborations.**
+<p><sub><b>Source code:</b> &nbsp;<a href="https://github.com/harshshirke66/SwasthSetu">SwasthSetu</a> &nbsp;·&nbsp; <a href="https://github.com/harshshirke66/PawStay">PawStay</a> &nbsp;·&nbsp; <a href="https://github.com/harshshirke66/PROJECT-KISAN">Project Kisan</a> &nbsp;·&nbsp; <a href="https://github.com/harshshirke66/AntarVani">AntarVani</a> &nbsp;·&nbsp; <a href="https://github.com/harshshirke66/QueryLab">QueryLab</a> &nbsp;·&nbsp; <a href="https://github.com/harshshirke66/LEGAL-AI">Legal AI</a></sub></p>
 
-## Featured projects
+<img src="assets/h-experience.svg" width="100%" alt="Experience"/>
 
-<table>
-<tr>
-<td width="50%" align="center">
-<a href="https://github.com/harshshirke66/SwasthSetu"><img src="assets/swasthsetu.svg" width="100%" alt="SwasthSetu"/></a><br/>
-<a href="https://swasthsetuweb.vercel.app">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/harshshirke66/SwasthSetu">Source code</a>
-</td>
-<td width="50%" align="center">
-<a href="https://github.com/harshshirke66/PawStay"><img src="assets/pawstay.svg" width="100%" alt="PawStay"/></a><br/>
-<a href="https://pawstay-three.vercel.app/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/harshshirke66/PawStay">Source code</a>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-<a href="https://github.com/harshshirke66/PROJECT-KISAN"><img src="assets/kisan.svg" width="100%" alt="Project Kisan"/></a><br/>
-<a href="https://projectkisan.vercel.app/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/harshshirke66/PROJECT-KISAN">Source code</a>
-</td>
-<td width="50%" align="center">
-<a href="https://github.com/harshshirke66/AntarVani"><img src="assets/antarvani.svg" width="100%" alt="AntarVani"/></a><br/>
-<a href="https://antarvani.vercel.app/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/harshshirke66/AntarVani">Source code</a>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-<a href="https://github.com/harshshirke66/QueryLab"><img src="assets/querylab.svg" width="100%" alt="QueryLab"/></a><br/>
-<a href="https://querylab-ten.vercel.app/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/harshshirke66/QueryLab">Source code</a>
-</td>
-<td width="50%" align="center">
-<a href="https://github.com/harshshirke66/LEGAL-AI"><img src="assets/legalai.svg" width="100%" alt="Legal AI"/></a><br/>
-<a href="https://precrastai.vercel.app/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/harshshirke66/LEGAL-AI">Source code</a>
-</td>
-</tr>
-</table>
+<img src="assets/exp-sugamaya.svg" width="100%" alt="React Native App Developer Intern at Sugamaya Governance LLP, Jun 2026 to Oct 2026"/>
 
-## Experience & leadership
+<img src="assets/exp-tarapower.svg" width="100%" alt="Web Developer Intern at Tarapowertech Engineering and Services, Oct 2025 to Nov 2025"/>
 
-<img src="assets/experience.svg" width="100%" alt="Experience and leadership timeline"/>
+<img src="assets/h-stack.svg" width="100%" alt="Tech Stack"/>
 
-## Tech stack
+<img src="assets/stack.svg" width="100%" alt="Python, Java, TypeScript, SQL, React, Next.js, React Native, Flutter, Expo, Node.js, Express, Appwrite, TensorFlow, PyTorch, Scikit-learn, Pandas, NumPy, PostgreSQL, Supabase, MySQL, Redis, GCP, Vercel, Cloudflare R2, Git"/>
 
-<div align="center">
+<img src="assets/h-wins.svg" width="100%" alt="Achievements"/>
 
-<table>
-<tr><td><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=python,java,ts,js&theme=dark" alt="python, java, ts, js"/> &nbsp;SQL</td></tr>
-<tr><td><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=react,nextjs,html,css&theme=dark" alt="react, nextjs, html, css"/></td></tr>
-<tr><td><b>Mobile</b></td><td><img src="https://skillicons.dev/icons?i=react,flutter&theme=dark" alt="react, flutter"/> &nbsp;React Native · Expo · EAS Build</td></tr>
-<tr><td><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,express,appwrite&theme=dark" alt="nodejs, express, appwrite"/> &nbsp;REST APIs</td></tr>
-<tr><td><b>AI / ML</b></td><td><img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark" alt="tensorflow, pytorch, sklearn"/> &nbsp;Pandas · NumPy</td></tr>
-<tr><td><b>Data</b></td><td><img src="https://skillicons.dev/icons?i=postgres,supabase,mysql,redis&theme=dark" alt="postgres, supabase, mysql, redis"/></td></tr>
-<tr><td><b>Cloud & Tools</b></td><td><img src="https://skillicons.dev/icons?i=gcp,vercel,cloudflare,git,github,vscode&theme=dark" alt="gcp, vercel, cloudflare, git, github, vscode"/></td></tr>
-</table>
+<img src="assets/achievements.svg" width="100%" alt="1st Prize BizPitch Arena National Level (Secure Her); Finalist Techfest IIT Bombay (AntarVani); 3rd Place Pitch Perfect 4.0; 3rd Place INGENIOUS 2026 (AntarVani)"/>
 
-</div>
+<img src="assets/h-activity.svg" width="100%" alt="GitHub Activity"/>
 
-## Achievements
+<p>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=harshshirke66&show_icons=true&hide_rank=true&hide=prs,issues&card_width=420&line_height=33&border_radius=16&bg_color=0f1524&border_color=23395d&title_color=22d3ee&icon_color=a78bfa&text_color=cbd5e1" alt="GitHub stats"/>
+<img width="49%" src="https://streak-stats.demolab.com/?user=harshshirke66&border_radius=16&background=0f1524&border=23395d&stroke=23395d&ring=22d3ee&fire=a78bfa&currStreakLabel=22d3ee&currStreakNum=f8fafc&sideNums=f8fafc&sideLabels=cbd5e1&dates=64748b" alt="GitHub streak"/>
+</p>
 
-| | Award | For |
-|:-:|:--|:--|
-| 🥇 | **1st Prize**, BizPitch Arena (National Level) | Secure Her |
-| 🏆 | **Finalist**, Techfest IIT Bombay | AntarVani |
-| 🥉 | **3rd Place**, Pitch Perfect 4.0 (E-Cell UCOE) | |
-| 🥉 | **3rd Place**, INGENIOUS 2026 Mini Project Presentation | AntarVani |
-
-## GitHub activity
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=harshshirke66&show_icons=true&hide_border=true&hide_rank=true&hide=prs,issues&bg_color=0b0f19&title_color=22d3ee&icon_color=a78bfa&text_color=cbd5e1" alt="GitHub stats"/>
-<img height="180" src="https://streak-stats.demolab.com/?user=harshshirke66&hide_border=true&background=0b0f19&ring=22d3ee&fire=a78bfa&currStreakLabel=22d3ee&currStreakNum=f8fafc&sideNums=f8fafc&sideLabels=cbd5e1&dates=64748b" alt="GitHub streak"/>
-
-<img src="https://raw.githubusercontent.com/harshshirke66/harshshirke66/output/activity-graph.svg" width="100%" alt="Contribution timeline"/>
+<img width="100%" src="https://raw.githubusercontent.com/harshshirke66/harshshirke66/output/activity-graph.svg" alt="Contribution timeline"/>
 
 </div>
